@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+   
+    <link href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css'rel = 'stylesheet'>
+      
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <div class = "container">
+    <div class = "menu">
+        <h1>MENU</h1>
+        <ul>
+            <li><a href ="profile.html"><i class="fas fa-circle-user"></i>Customer information</a></li>
+            <li><a href="selection.html"><i class="fas fa-gas-pump"></i>Select fuel</a></li>
+            <li><a href="cart.html"><i class="fas fa-cart-shopping"></i>Cart</a></li>
+            <li><a href="card.html"><i class="fas fa-credit-card"></i>Add card</a></li>
+            <li><a href="payment.html"><i class="fas fa-receipt"></i>Receipt</a></li>
+            <li><a href = "contact.html"><i class="fas fa-phone"></i> Support</a></li>
+             <li><a href="signout.html"><i class="fas fa-sign-out-alt"></i>Logout</a></li>
+
+            <li><a href=""></a></li>
+        </ul>
+    </div>
+    <div class = "fuel-section">
+        <h2>SELECT FUEL</h2>
+       
+            <label for ="fuel-type">Fuel type:</label>
+            <select id = "fuel-type"required>
+                <option value = "">select fuel type</option>
+                <option value = "petrol"> Petrol</option>
+                <option value = "diesel">Diesel</option>
+                <option value = "electric">Electric</option>
+                <option value = "hybrid">Hybrid</option>
+            </select>
+            <label for  = "fuel-name">Fuel name:</label>
+            <select id = "fuel-name"required>
+               <option value="">select fuel name</option>
+               <option value="95"data-price = "R22.50/l">Petrol unleaded 95 -R22.50/l</option>
+                <option value="93" data-price = "R21.80/l"> Petrol unleaded 93 - R21.80/l</option>
+                <option value="diesel50" data-price = "R20.00/l">Diesel 50ppm - R20.00/l</option>
+                <option value="diesel500"data-price = "R19.50/l">Diesel 500ppm -R19.50/l</option>
+                <option value="ev" data-price ="R5.00/kwH">Electric charging R5.00/kwH</option>
+                <option value="hybrid" data-price ="R23:00/l">Hybrid blend R23.00/l</option>
+                
+      </select>
+       <label for = "litres">Quantity:</label>
+      <input type = "number"id = "quantity"placeholder="Quantity (litres)"min = "1"required>
+       <label for  = "estimate">Subtotal:</label>
+      <input type ="number"id = "subtotal"placeholder = "Subtotal(R)"readonly>
+    
+      <button type ="button"onclick ="calculateSubtotal()">Add to basket</button>
+
+   
+    </div>
+    </div>
+     <footer>
+    <p>&copy; 2026 Fuel Ordering System. All rights reserved.</p>
+  </footer>
+     </body>
+</html>
